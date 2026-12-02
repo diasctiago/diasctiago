@@ -10,19 +10,21 @@
 
 ### 🧭 Sobre
 
-Formado em Engenharia da Computação, com MBA em Gestão da Informação e Business Intelligence e especialização em Data Science. Mais de 10 anos resolvendo problemas com dados, comecei estruturando ETL e Data Warehouse clássicos e hoje construo a arquitetura de sistemas onde eventos nascem em sensores e câmeras, viram streams, passam por pipelines orquestrados e chegam como decisão em tempo real.
+Formado em Engenharia da Computação, com MBA em Gestão da Informação e Business Intelligence e especialização em Data Science. Mais de 10 anos resolvendo problemas com dados, comecei estruturando ETL e Data Warehouse clássicos e hoje construo a arquitetura de sistemas onde eventos nascem em câmeras, viram streams, passam por pipelines orquestrados e chegam como decisão em tempo real.
 
 No dia a dia isso é:
 
 - 🧱 **Arquitetura de plataforma de dados**, definindo padrões de modelagem, contratos de dados entre squads e estratégias de migração com retenção de histórico
 - 🔄 **Orquestração de pipelines** com Airflow, transformando dados brutos em camadas confiáveis (bronze → silver → gold) com dbt sobre data lake na nuvem
 - 📡 **Ingestão em tempo real** de eventos de alto volume via streaming (Kinesis, MQTT), com enriquecimento antes de chegar ao lake
-- 👁️ **Visão computacional aplicada**, com modelos próprios em produção extraindo informação estruturada de imagens de câmeras
+- 👁️ **Visão computacional aplicada a dados**, enriquecendo eventos de câmera com a leitura de placas para virar alerta e análise
 - 🔌 **APIs de dados** que expõem contratos versionados e estáveis para quem consome, não só dashboards, mas também outros sistemas e agentes
+- ⚡ **Confiabilidade e performance**, com autoscaling por saturação, alertas de serviço e cache
 - 🏗️ **Infraestrutura como código**, porque pipeline sem IaC reprodutível é pipeline que quebra silenciosamente
 - 🔍 **Governança e qualidade de dados**, com linhagem, documentação técnica e testes automatizados como parte do pipeline
-- 🤖 **Agentes de IA sobre dados de produção**, criando automações com LLMs que interpretam pedidos de negócio e aceleram o próprio desenvolvimento de dados
-- 🎓 **Ensino e mentoria**, formando profissionais de Data Analytics e Data Science e ajudando outros times a crescerem em dados
+- 🤖 **Agentes de IA sobre dados de produção**, conectados via MCP com permissão por perfil, criando automações com LLMs que interpretam pedidos de negócio e aceleram o próprio desenvolvimento de dados
+- 🧠 **Engenharia assistida por IA**, com padrões do time como código e revisão automática de PRs
+- 🎓 **Ensino e mentoria**: fui professor de Data Analytics e Data Science e hoje ajudo outros times a crescerem em dados
 
 ---
 
